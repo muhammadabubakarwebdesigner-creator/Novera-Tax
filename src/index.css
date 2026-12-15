@@ -5,38 +5,55 @@
   --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  --color-navy: #0E1F3D;
-  --color-navy-mid: #162E57;
-  --color-cobalt: #2563EB;
-  --color-cobalt-deep: #1D4ED8;
-  --color-teal: #14B8A6;
-  --color-teal-deep: #0A7B70;
-  --color-mint: #E6F7F4;
-  --color-sky-soft: #EFF6FF;
-  --color-canvas: #F6F9FC;
-  --color-surface: #EDF2F8;
-  --color-ink: #1E293B;
-  --color-secondary: #526277;
-  --color-hairline: #DCE4EE;
+  /* Primary brand colours */
+  --color-navy: #171B38;
+  --color-violet: #635BFF;
+  --color-violet-hover: #5046E5;
+  --color-periwinkle: #8C96FF;
+  --color-periwinkle-light: #9AA4FF;
+  --color-mint: #48D6A0;
+  --color-mint-text: #0F7652;
+  --color-lavender: #EEEAFE;
+
+  /* Supporting colours */
+  --color-cream: #FFF9F0;
+  --color-pale-blue: #EEF3FF;
+  --color-mint-soft: #E8F8F1;
+  --color-lavender-soft: #F4F1FF;
+  --color-ink: #20243A;
+  --color-secondary: #626B80;
+  --color-hairline: #E7E9F0;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #F6F9FC;
-    color: #1E293B;
+    background-color: #FFFFFF;
+    color: #20243A;
     scroll-behavior: smooth;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    color: #0E1F3D;
+    color: #171B38;
     text-wrap: balance;
   }
 
   button, a, input, select, textarea {
-    outline-color: #0A7B70;
+    outline-color: #635BFF;
   }
+}
+
+.novera-gradient-violet {
+  background-image: linear-gradient(135deg, #635BFF 0%, #9AA4FF 100%);
+}
+
+.novera-gradient-lavender {
+  background-image: linear-gradient(135deg, #EEEAFE 0%, #EEF3FF 100%);
+}
+
+.novera-gradient-mint {
+  background-image: linear-gradient(135deg, #48D6A0 0%, #DDF7EA 100%);
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -7,7 +7,7 @@ interface PrimaryButtonProps {
   onClick?: () => void;
   type?: 'button' | 'submit';
   children: ReactNode;
-  variant?: 'navy' | 'teal' | 'outline';
+  variant?: 'violet' | 'navy' | 'mint' | 'outline';
   size?: 'sm' | 'md' | 'lg';
   className?: string;
   disabled?: boolean;
@@ -18,7 +18,7 @@ export function PrimaryButton({
   onClick,
   type = 'button',
   children,
-  variant = 'teal',
+  variant = 'violet',
   size = 'md',
   className = '',
   disabled = false,
@@ -30,13 +30,15 @@ export function PrimaryButton({
   }[size];
 
   const variantStyles = {
-    navy: 'bg-[#0E1F3D] text-white hover:bg-[#162E57] border border-[#0E1F3D] shadow-[0_6px_18px_-8px_rgba(14,31,61,0.45)]',
-    teal: 'bg-[#0A7B70] text-white hover:bg-[#08665D] border border-[#0A7B70] shadow-[0_8px_22px_-8px_rgba(10,123,112,0.5)] font-semibold',
+    violet:
+      'bg-[#635BFF] text-white hover:bg-[#5046E5] border border-[#635BFF] shadow-[0_8px_22px_-8px_rgba(99,91,255,0.52)] hover:shadow-[0_12px_26px_-8px_rgba(99,91,255,0.62)] font-semibold',
+    navy: 'bg-[#171B38] text-white hover:bg-[#232952] border border-[#171B38] shadow-[0_8px_20px_-8px_rgba(23,27,56,0.4)] font-semibold',
+    mint: 'bg-[#48D6A0] text-[#171B38] hover:bg-[#39C590] border border-[#48D6A0] shadow-[0_8px_20px_-8px_rgba(72,214,160,0.45)] font-semibold',
     outline:
-      'bg-white text-[#0E1F3D] hover:bg-[#EFF6FF] border border-[#DCE4EE] hover:border-[#2563EB]/45',
+      'bg-white text-[#171B38] hover:bg-[#F4F1FF] border border-[#E7E9F0] hover:border-[#8C96FF] font-medium',
   }[variant];
 
-  const baseClass = `inline-flex items-center justify-center gap-2 rounded-lg font-medium whitespace-nowrap shrink-0 transition-all duration-150 group focus-visible:outline-2 focus-visible:outline-offset-2 ${sizeStyles} ${variantStyles} ${
+  const baseClass = `inline-flex items-center justify-center gap-2 rounded-lg whitespace-nowrap shrink-0 transition-all duration-150 group focus-visible:outline-2 focus-visible:outline-offset-2 ${sizeStyles} ${variantStyles} ${
     disabled ? 'opacity-60 cursor-not-allowed' : ''
   } ${className}`;
 
