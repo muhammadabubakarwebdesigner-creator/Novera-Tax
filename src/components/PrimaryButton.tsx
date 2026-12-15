@@ -54,7 +54,7 @@ export function PrimaryButton({
 
   if (to) {
     return (
-      <Link to={to} className={baseClass}>
+      <Link to={to} onClick={onClick} className={baseClass}>
         {content}
       </Link>
     );
