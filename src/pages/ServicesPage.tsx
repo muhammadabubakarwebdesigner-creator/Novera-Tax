@@ -9,6 +9,7 @@ import {
   getServicesByGroup,
   WHO_THIS_IS_FOR,
 } from '../data/services';
+import crossborderDeskImg from '../assets/images/editorial_crossborder_desk_1797517985457.jpg';
 
 export function ServicesPage() {
   const [selectedGroup, setSelectedGroup] = useState<ServiceGroupId | 'all'>('all');
@@ -25,27 +26,26 @@ export function ServicesPage() {
         description="Organized directory of 21 CPA-led services across entity structure, U.S. company formation, Form 5472 compliance, QuickBooks bookkeeping, and expat tax returns."
       />
 
-      {/* Introductory Section */}
-      <section className="relative pt-12 pb-12 md:pt-16 md:pb-14 bg-gradient-to-b from-[#FFFFFF] via-[#F4F1FF]/55 to-[#FFFFFF] overflow-hidden">
-        <div
-          className="absolute -top-24 right-0 w-96 h-96 rounded-full bg-radial from-[#EEEAFE] to-transparent blur-3xl pointer-events-none"
-          aria-hidden="true"
-        />
-        <div className="relative max-w-[1160px] mx-auto px-5 sm:px-8">
+      {/* Deep Forest Green Editorial Directory Header */}
+      <section className="pt-12 pb-12 md:pt-16 md:pb-16 bg-[#073B32] text-[#FAF7F0] atelier-dark-pattern border-b border-[#D6B36A]/35">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="max-w-3xl">
-            <p className="text-[13px] font-semibold text-[#635BFF] mb-3">
-              Service Directory
-            </p>
-            <h1 className="font-display text-3xl sm:text-4xl font-semibold text-[#171B38] tracking-tight">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="h-[1px] w-7 bg-[#D6B36A]" aria-hidden="true" />
+              <p className="text-[12.5px] font-semibold tracking-wide text-[#D6B36A]">
+                Service Directory
+              </p>
+            </div>
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold text-[#FAF7F0] tracking-tight">
               Services
             </h1>
-            <p className="mt-4 text-[16px] text-[#626B80] leading-relaxed">
-              Every service is structured by stage—from deciding whether a U.S. company fits your business to annual IRS filings, bookkeeping, expat reporting, and CPA advisory. Select any stage below or open a service to read more.
+            <p className="mt-4 text-[16.5px] text-[#E6F0E9]/85 leading-relaxed max-w-2xl">
+              Our 21 services are organized into eight stages—from structure consultation and initial formation to annual IRS filings, QuickBooks Online bookkeeping, e-commerce sales tax guidance, and U.S. expat tax compliance.
             </p>
           </div>
 
-          {/* Interactive Service-Category Filter Bar */}
-          <div className="mt-8 bg-white border border-[#E7E9F0] rounded-xl p-2 shadow-[0_12px_28px_-20px_rgba(23,27,56,0.18)]">
+          {/* Interactive Filter Bar */}
+          <div className="mt-9 bg-[#FAF7F0] border border-[#D6B36A]/40 rounded-xl p-2 shadow-[0_18px_40px_-20px_rgba(0,0,0,0.4)]">
             <div
               role="tablist"
               aria-label="Filter services by stage"
@@ -58,8 +58,8 @@ export function ServicesPage() {
                 onClick={() => setSelectedGroup('all')}
                 className={`px-3.5 py-2 rounded-lg text-[13.5px] font-medium whitespace-nowrap shrink-0 transition-colors ${
                   selectedGroup === 'all'
-                    ? 'bg-[#635BFF] text-white shadow-xs'
-                    : 'text-[#626B80] hover:text-[#171B38] hover:bg-[#F4F1FF]'
+                    ? 'bg-[#064E3B] text-[#FAF7F0]'
+                    : 'text-[#68756D] hover:text-[#073B32] hover:bg-[#E6F0E9]'
                 }`}
               >
                 All stages
@@ -75,13 +75,13 @@ export function ServicesPage() {
                     onClick={() => setSelectedGroup(group.id)}
                     className={`px-3.5 py-2 rounded-lg text-[13.5px] font-medium whitespace-nowrap shrink-0 transition-colors ${
                       active
-                        ? 'bg-[#635BFF] text-white shadow-xs'
-                        : 'text-[#626B80] hover:text-[#171B38] hover:bg-[#F4F1FF]'
+                        ? 'bg-[#064E3B] text-[#FAF7F0]'
+                        : 'text-[#68756D] hover:text-[#073B32] hover:bg-[#E6F0E9]'
                     }`}
                   >
                     <span
                       className={`font-mono text-[11px] tabular-nums mr-1.5 ${
-                        active ? 'text-[#EEEAFE]' : 'text-[#635BFF]'
+                        active ? 'text-[#D6B36A]' : 'text-[#8D6E32]'
                       }`}
                     >
                       {group.number}
@@ -95,36 +95,43 @@ export function ServicesPage() {
         </div>
       </section>
 
-      {/* Separated Service Groups with Distinct Coordinated Backgrounds */}
+      {/* Separated Service Groups */}
       <div>
-        {visibleGroups.map((group) => (
+        {visibleGroups.map((group, index) => (
           <ServiceCategorySection
             key={group.id}
             group={group}
             services={getServicesByGroup(group.id)}
+            index={index}
           />
         ))}
       </div>
 
-      {/* Who This Is For — Deep Midnight Navy Callout */}
-      <section className="py-16 md:py-20 bg-[#FFFFFF] border-t border-[#E7E9F0]">
-        <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
+      {/* Who This Is For — Rich Emerald Editorial Split */}
+      <section className="py-16 md:py-22 bg-[#FAF7F0] border-t border-[#E2DBD0]">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <SectionReveal>
-            <div className="bg-[#171B38] rounded-2xl p-7 sm:p-11 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start relative overflow-hidden text-white">
-              <div
-                className="absolute -right-16 -bottom-16 w-72 h-72 rounded-full bg-[#48D6A0]/15 blur-3xl pointer-events-none"
-                aria-hidden="true"
-              />
-              <div className="relative z-10 lg:col-span-4">
-                <p className="text-[12.5px] font-semibold text-[#48D6A0] mb-2">
+            <div className="bg-[#064E3B] border border-[#D6B36A]/35 rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch text-[#FAF7F0]">
+              <div className="lg:col-span-5 relative min-h-[240px]">
+                <img
+                  src={crossborderDeskImg}
+                  alt="International founder desk in warm travertine and emerald paneling"
+                  referrerPolicy="no-referrer"
+                  className="w-full h-full object-cover"
+                />
+                <div
+                  className="absolute inset-0 bg-gradient-to-r from-transparent to-[#064E3B]/45 hidden lg:block"
+                  aria-hidden="true"
+                />
+              </div>
+              <div className="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center">
+                <p className="text-[12.5px] font-semibold tracking-wide text-[#D6B36A] mb-2">
                   Client Profile
                 </p>
-                <h2 className="font-display text-2xl sm:text-3xl font-semibold text-white tracking-tight">
+                <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#FAF7F0] tracking-tight">
                   {WHO_THIS_IS_FOR.heading}
                 </h2>
-              </div>
-              <div className="relative z-10 lg:col-span-8">
-                <p className="text-[16px] sm:text-[17px] text-[#E7E9F0] leading-[1.75] max-w-[68ch]">
+                <p className="mt-4 text-[16px] sm:text-[17px] text-[#E6F0E9]/90 leading-[1.75] max-w-[65ch]">
                   {WHO_THIS_IS_FOR.body}
                 </p>
               </div>

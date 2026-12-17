@@ -1,59 +1,55 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Primary brand colours */
-  --color-navy: #171B38;
-  --color-violet: #635BFF;
-  --color-violet-hover: #5046E5;
-  --color-periwinkle: #8C96FF;
-  --color-periwinkle-light: #9AA4FF;
-  --color-mint: #48D6A0;
-  --color-mint-text: #0F7652;
-  --color-lavender: #EEEAFE;
-
-  /* Supporting colours */
-  --color-cream: #FFF9F0;
-  --color-pale-blue: #EEF3FF;
-  --color-mint-soft: #E8F8F1;
-  --color-lavender-soft: #F4F1FF;
-  --color-ink: #20243A;
-  --color-secondary: #626B80;
-  --color-hairline: #E7E9F0;
+  --color-emerald-rich: #064E3B;
+  --color-forest-deep: #073B32;
+  --color-jade: #10B981;
+  --color-jade-text: #065F46;
+  --color-gold: #D6B36A;
+  --color-gold-deep: #8D6E32;
+  --color-ivory: #FAF7F0;
+  --color-cream: #F3EBDD;
+  --color-sage: #E6F0E9;
+  --color-charcoal: #202923;
+  --color-muted: #68756D;
+  --color-hairline: #E2DBD0;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    background-color: #FFFFFF;
-    color: #20243A;
+    background-color: #FAF7F0;
+    color: #202923;
     scroll-behavior: smooth;
   }
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
-    color: #171B38;
+    color: #073B32;
     text-wrap: balance;
   }
 
   button, a, input, select, textarea {
-    outline-color: #635BFF;
+    outline-color: #064E3B;
   }
 }
 
-.novera-gradient-violet {
-  background-image: linear-gradient(135deg, #635BFF 0%, #9AA4FF 100%);
+.atelier-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(6, 78, 59, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6, 78, 59, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
 }
 
-.novera-gradient-lavender {
-  background-image: linear-gradient(135deg, #EEEAFE 0%, #EEF3FF 100%);
-}
-
-.novera-gradient-mint {
-  background-image: linear-gradient(135deg, #48D6A0 0%, #DDF7EA 100%);
+.atelier-dark-pattern {
+  background-image:
+    linear-gradient(to right, rgba(214, 179, 106, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(214, 179, 106, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
 }
 
 @media (prefers-reduced-motion: reduce) {

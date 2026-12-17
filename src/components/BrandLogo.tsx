@@ -19,41 +19,35 @@ export function BrandLogo({variant = 'light', size = 'md'}: BrandLogoProps) {
         viewBox="0 0 36 36"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className={`${markSize} shrink-0 transition-transform duration-200 group-hover:scale-[1.04]`}
+        className={`${markSize} shrink-0 transition-transform duration-150 group-hover:scale-[1.03]`}
         aria-hidden="true"
       >
-        <defs>
-          <linearGradient
-            id={`nvr-logo-grad-${variant}`}
-            x1="10"
-            y1="10"
-            x2="26"
-            y2="26"
-            gradientUnits="userSpaceOnUse"
-          >
-            <stop offset="0%" stopColor="#635BFF" />
-            <stop offset="100%" stopColor="#9AA4FF" />
-          </linearGradient>
-        </defs>
         <rect
           width="36"
           height="36"
-          rx="8"
-          fill={isDarkSurface ? '#FFFFFF' : '#171B38'}
+          rx="6"
+          fill={isDarkSurface ? '#FAF7F0' : '#073B32'}
+        />
+        <rect
+          x="2"
+          y="2"
+          width="32"
+          height="32"
+          rx="4.5"
+          stroke="#D6B36A"
+          strokeOpacity={isDarkSurface ? '0.6' : '0.45'}
+          strokeWidth="0.9"
         />
         <path
-          d="M10 26V10H14.2L21.8 20.6V10H26V26H21.8L14.2 15.4V26H10Z"
-          fill={isDarkSurface ? '#171B38' : '#FFFFFF'}
+          d="M10.5 25.5V10.5H14.2L21.8 20.6V10.5H25.5V25.5H21.8L14.2 15.4V25.5H10.5Z"
+          fill={isDarkSurface ? '#073B32' : '#FAF7F0'}
         />
-        <path
-          d="M21.8 10H26V15L21.8 10Z"
-          fill={`url(#nvr-logo-grad-${variant})`}
-        />
-        <rect x="10" y="23.2" width="4.2" height="2.8" fill="#48D6A0" />
+        <path d="M21.8 10.5H25.5V15L21.8 10.5Z" fill="#D6B36A" />
+        <rect x="10.5" y="23" width="3.7" height="2.5" fill="#10B981" />
       </svg>
       <span
-        className={`font-display text-[17px] font-bold tracking-tight ${
-          isDarkSurface ? 'text-white' : 'text-[#171B38]'
+        className={`font-display text-[18px] font-semibold tracking-[-0.015em] whitespace-nowrap shrink-0 ${
+          isDarkSurface ? 'text-[#FAF7F0]' : 'text-[#073B32]'
         }`}
       >
         Novera Tax

@@ -31,6 +31,7 @@ export interface ServiceGroup {
   number: string;
   title: string;
   shortLabel: string;
+  summary: string;
 }
 
 export const SERVICE_GROUPS: ServiceGroup[] = [
@@ -39,48 +40,64 @@ export const SERVICE_GROUPS: ServiceGroup[] = [
     number: '01',
     title: 'Before you start',
     shortLabel: 'Before you start',
+    summary:
+      'Decide whether a U.S. company suits your business, LLC or corporation, and which state fits your situation.',
   },
   {
     id: 'set-up',
     number: '02',
     title: 'Set-up',
     shortLabel: 'Set-up',
+    summary:
+      'State formation filings, federal EIN from the IRS, and document preparation for U.S. banks and payment processors.',
   },
   {
     id: 'every-year',
     number: '03',
     title: 'Every year',
     shortLabel: 'Every year',
+    summary:
+      'Annual IRS filings including Form 5472 with pro forma Form 1120, state reports, and corporate or partnership returns.',
   },
   {
     id: 'bookkeeping',
     number: '04',
     title: 'Bookkeeping',
     shortLabel: 'Bookkeeping',
+    summary:
+      'QuickBooks Online set-up, monthly reconciliation, readable financial reports, catch-up work, and year-end tax records.',
   },
   {
     id: 'ongoing',
     number: '05',
     title: 'Ongoing',
     shortLabel: 'Ongoing',
+    summary:
+      'Guidance on when selling into U.S. states creates a sales tax registration duty, and help registering.',
   },
   {
     id: 'us-expats',
     number: '06',
     title: 'U.S. expats',
     shortLabel: 'U.S. expats',
+    summary:
+      'Form 1040 expat tax returns, FBAR and Form 8938 account reporting, Form 5471, and prior-year catch-up filings.',
   },
   {
     id: 'when-needed',
     number: '07',
     title: 'When needed',
     shortLabel: 'When needed',
+    summary:
+      'ITIN application support when required, clean-up of missed Form 5472 filings, and proper company dissolution.',
   },
   {
     id: 'advisory',
     number: '08',
     title: 'Advisory',
     shortLabel: 'Advisory',
+    summary:
+      'CPA advice on entity structure, owner pay and distributions, tax planning, and IRS notices.',
   },
 ];
 
@@ -452,6 +469,83 @@ export const HOME_CONTENT = {
     'Forming a U.S. LLC takes a day. Keeping it out of trouble with the IRS takes someone who knows the rules. Most online formation sites stop once your company is registered, and many foreign owners only learn about their annual IRS filing when a $25,000 penalty notice arrives. We do it differently. Your company is set up and looked after by Yasir Riaz, a Texas-licensed Certified Public Accountant with seven years at a Big Four accounting firm in Houston, who works with non-U.S. owners of U.S. companies every day. You get one person who forms the company, files what the IRS requires each year, and answers your questions in plain language, in English or Urdu.',
   cta: 'Book a free consultation',
 };
+
+export const TRUST_INDICATORS = [
+  {
+    label: 'Texas CPA License No. 101630',
+    detail: 'Publicly verifiable on the Texas State Board website',
+  },
+  {
+    label: 'Big Four Experience',
+    detail: 'Seven years in Houston, left as Manager',
+  },
+  {
+    label: 'IRS Registered Preparer',
+    detail: 'Active PTIN & Certified QuickBooks ProAdvisor',
+  },
+  {
+    label: 'English & Urdu',
+    detail: 'Clear answers across Dallas and Pakistan time zones',
+  },
+];
+
+export const WHO_WE_HELP_CARDS = [
+  {
+    id: 'ecommerce',
+    title: 'E-commerce sellers',
+    description:
+      'Amazon, Shopify and other online sellers needing U.S. formation, sales tax guidance, and annual IRS compliance.',
+    linkTo: '/services/sales-tax-guidance-ecommerce',
+  },
+  {
+    id: 'freelancers',
+    title: 'Freelancers and IT professionals',
+    description:
+      'Software developers, agencies, and SaaS founders billing U.S. clients or working with U.S. platforms and payment processors.',
+    linkTo: '/services/getting-paid-guidance',
+  },
+  {
+    id: 'foreign-owners',
+    title: 'Foreign owners of U.S. companies',
+    description:
+      'Non-U.S. owners who need an EIN without an SSN, Form 5472 with pro forma Form 1120, state renewals, and clean books.',
+    linkTo: '/services/form-5472-pro-forma-1120',
+  },
+  {
+    id: 'us-expats',
+    title: 'U.S. expats',
+    description:
+      'U.S. citizens and green card holders living abroad needing Form 1040 returns, FBAR, Form 8938, and Form 5471 filings.',
+    linkTo: '/services/expat-tax-returns',
+  },
+];
+
+export const CLIENT_PROCESS_STEPS = [
+  {
+    step: '01',
+    title: 'Structure consultation',
+    description:
+      'Review whether a U.S. company suits your business, LLC or corporation, and which state fits your situation.',
+  },
+  {
+    step: '02',
+    title: 'Formation & IRS EIN',
+    description:
+      'File state articles, arrange a registered agent, prepare your operating agreement, and obtain a federal EIN.',
+  },
+  {
+    step: '03',
+    title: 'Bookkeeping & reports',
+    description:
+      'Set up QuickBooks Online from day one with monthly reconciliation and readable profit and loss and balance sheet reports.',
+  },
+  {
+    step: '04',
+    title: 'Annual IRS & state filings',
+    description:
+      'File Form 5472 with pro forma Form 1120, corporate or partnership returns, and state renewals with the same CPA.',
+  },
+];
 
 export const WHY_CHOOSE_US_POINTS = [
   {

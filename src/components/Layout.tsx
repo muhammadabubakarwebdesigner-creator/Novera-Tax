@@ -22,7 +22,7 @@ export function Layout({children}: LayoutProps) {
   }, [pathname, hash]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#20243A]">
+    <div className="min-h-screen flex flex-col bg-[#FAF7F0] text-[#202923]">
       <Header />
       <main className="flex-1">{children}</main>
       <Footer />

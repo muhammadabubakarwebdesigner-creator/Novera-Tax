@@ -11,61 +11,63 @@ export function ContactPage() {
         schemaType="ContactPage"
       />
 
-      <section className="pt-12 pb-20 md:pt-16 md:pb-28 bg-gradient-to-b from-[#F4F1FF]/65 via-[#FFF9F0]/45 to-[#FFFFFF]">
-        <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
+      <section className="pt-12 pb-20 md:pt-16 md:pb-28 bg-[#FAF7F0] atelier-grid-pattern border-b border-[#E2DBD0]">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            <div className="lg:col-span-5 space-y-6">
+            <div className="lg:col-span-5 space-y-7">
               <div>
-                <p className="text-[13px] font-semibold text-[#635BFF] mb-3">
-                  Contact Novera Tax
-                </p>
-                <h1 className="font-display text-3xl sm:text-4xl font-semibold text-[#171B38] tracking-tight">
+                <div className="flex items-center gap-3 mb-3.5">
+                  <span className="h-[1px] w-7 bg-[#D6B36A]" aria-hidden="true" />
+                  <p className="text-[12.5px] font-semibold tracking-wide text-[#064E3B]">
+                    Contact Novera Tax
+                  </p>
+                </div>
+                <h1 className="font-display text-3xl sm:text-5xl font-semibold text-[#073B32] tracking-tight leading-[1.12]">
                   Book a free consultation
                 </h1>
-                <p className="mt-4 text-[16px] text-[#626B80] leading-relaxed">
+                <p className="mt-4 text-[16px] text-[#68756D] leading-relaxed">
                   Share a short overview of your business and what you need help with. Your inquiry goes directly to Yasir Riaz, a Texas-licensed U.S. Certified Public Accountant.
                 </p>
               </div>
 
-              <div className="bg-[#171B38] border border-[#252B54] rounded-2xl p-6 space-y-4 text-white shadow-[0_24px_48px_-24px_rgba(23,27,56,0.45)] relative overflow-hidden">
-                <div className="absolute top-0 inset-x-0 h-1 novera-gradient-violet" aria-hidden="true" />
-                <div className="flex items-start gap-3.5 pt-1">
-                  <div className="w-9 h-9 rounded-lg bg-[#48D6A0]/20 border border-[#48D6A0]/35 text-[#48D6A0] flex items-center justify-center shrink-0">
+              <div className="bg-[#073B32] border border-[#D6B36A]/40 rounded-2xl p-6 sm:p-7 space-y-5 text-[#FAF7F0] shadow-[0_24px_48px_-24px_rgba(7,59,50,0.35)]">
+                <div className="flex items-start gap-3.5">
+                  <div className="w-9 h-9 rounded-lg bg-[#064E3B] border border-[#D6B36A]/40 text-[#D6B36A] flex items-center justify-center shrink-0">
                     <ShieldCheck className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <div>
-                    <p className="text-[14px] font-semibold text-white">
+                    <p className="text-[14px] font-semibold text-[#FAF7F0]">
                       Licensed CPA review
                     </p>
-                    <p className="mt-0.5 text-[13.5px] text-[#CBD5E1] leading-relaxed">
+                    <p className="mt-0.5 text-[13.5px] text-[#E6F0E9]/85 leading-relaxed">
                       Texas CPA license no. 101630, registered paid preparer with the IRS.
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 pt-3 border-t border-white/12">
-                  <div className="w-9 h-9 rounded-lg bg-[#635BFF]/25 border border-[#8C96FF]/40 text-[#8C96FF] flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-3.5 pt-4 border-t border-[#D6B36A]/25">
+                  <div className="w-9 h-9 rounded-lg bg-[#064E3B] border border-[#10B981]/40 text-[#10B981] flex items-center justify-center shrink-0">
                     <Globe2 className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <div>
-                    <p className="text-[14px] font-semibold text-white">
+                    <p className="text-[14px] font-semibold text-[#FAF7F0]">
                       Plain-language guidance
                     </p>
-                    <p className="mt-0.5 text-[13.5px] text-[#CBD5E1] leading-relaxed">
+                    <p className="mt-0.5 text-[13.5px] text-[#E6F0E9]/85 leading-relaxed">
                       Consultations available in English or Urdu for founders outside the United States.
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-start gap-3.5 pt-3 border-t border-white/12">
-                  <div className="w-9 h-9 rounded-lg bg-[#48D6A0]/20 border border-[#48D6A0]/35 text-[#48D6A0] flex items-center justify-center shrink-0">
+                <div className="flex items-start gap-3.5 pt-4 border-t border-[#D6B36A]/25">
+                  <div className="w-9 h-9 rounded-lg bg-[#064E3B] border border-[#D6B36A]/40 text-[#D6B36A] flex items-center justify-center shrink-0">
                     <FileText className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <div>
-                    <p className="text-[14px] font-semibold text-white">
+                    <p className="text-[14px] font-semibold text-[#FAF7F0]">
                       Initial inquiry privacy
                     </p>
-                    <p className="mt-0.5 text-[13.5px] text-[#CBD5E1] leading-relaxed">
+                    <p className="mt-0.5 text-[13.5px] text-[#E6F0E9]/85 leading-relaxed">
                       Please do not include passport numbers, Social Security numbers, bank account details, or personal documents in this form.
                     </p>
                   </div>

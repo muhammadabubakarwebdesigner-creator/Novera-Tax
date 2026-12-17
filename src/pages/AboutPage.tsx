@@ -3,6 +3,7 @@ import {PageHead} from '../components/PageHead';
 import {SectionReveal} from '../components/SectionReveal';
 import {CTASection} from '../components/CTASection';
 import {ABOUT_CONTENT} from '../data/services';
+import libraryStudyImg from '../assets/images/editorial_library_study_1797517984742.jpg';
 
 export function AboutPage() {
   return (
@@ -13,66 +14,70 @@ export function AboutPage() {
         schemaType="AboutPage"
       />
 
-      {/* Header & Biography — Warm Cream to White */}
-      <section className="pt-12 pb-16 md:pt-16 md:pb-20 bg-gradient-to-b from-[#FFF9F0] via-white to-[#FFFFFF]">
-        <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
-          <div className="max-w-2xl mb-10">
-            <p className="text-[13px] font-semibold text-[#635BFF] mb-3">
-              Practice Leadership
-            </p>
-            <h1 className="font-display text-3xl sm:text-4xl font-semibold text-[#171B38] tracking-tight">
+      {/* Editorial Biography & Portrait Frame */}
+      <section className="pt-12 pb-18 md:pt-16 md:pb-22 bg-[#FAF7F0] atelier-grid-pattern border-b border-[#E2DBD0]">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-2xl mb-12">
+            <div className="flex items-center gap-3 mb-3.5">
+              <span className="h-[1px] w-7 bg-[#D6B36A]" aria-hidden="true" />
+              <p className="text-[12.5px] font-semibold tracking-wide text-[#064E3B]">
+                Practice Leadership
+              </p>
+            </div>
+            <h1 className="font-display text-3xl sm:text-5xl font-semibold text-[#073B32] tracking-tight">
               {ABOUT_CONTENT.heading}
             </h1>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            {/* Dignified Portrait Placeholder Area */}
-            <div className="lg:col-span-4">
+            {/* Dignified Architectural Portrait Frame */}
+            <div className="lg:col-span-4 space-y-5">
               <div
-                className="bg-white border border-[#E7E9F0] rounded-2xl p-6 shadow-[0_20px_44px_-24px_rgba(23,27,56,0.2)]"
+                className="bg-[#FFFFFF] border border-[#D6B36A]/50 rounded-2xl p-4 shadow-[0_24px_48px_-24px_rgba(7,59,50,0.22)]"
                 aria-label="Portrait frame reserved for Yasir Riaz, CPA"
               >
-                <div className="aspect-[4/5] rounded-xl bg-[#171B38] relative overflow-hidden flex flex-col items-center justify-center p-6 text-center text-white">
-                  <div className="absolute top-0 inset-x-0 h-1.5 novera-gradient-violet" aria-hidden="true" />
+                <div className="aspect-[4/5] rounded-xl bg-[#073B32] relative overflow-hidden flex flex-col items-center justify-center p-6 text-center text-[#FAF7F0]">
                   <svg
                     className="absolute inset-0 w-full h-full opacity-55 pointer-events-none"
                     viewBox="0 0 320 400"
                     fill="none"
                     aria-hidden="true"
                   >
-                    <circle cx="160" cy="175" r="112" stroke="#8C96FF" strokeWidth="1.2" strokeOpacity="0.45" />
-                    <circle cx="160" cy="175" r="78" stroke="#48D6A0" strokeWidth="1.2" strokeOpacity="0.45" />
-                    <line x1="0" y1="312" x2="320" y2="312" stroke="#635BFF" strokeWidth="1" strokeOpacity="0.4" />
+                    <circle cx="160" cy="175" r="118" stroke="#D6B36A" strokeWidth="1" strokeOpacity="0.45" />
+                    <circle cx="160" cy="175" r="82" stroke="#10B981" strokeWidth="1" strokeOpacity="0.4" />
+                    <line x1="24" y1="312" x2="296" y2="312" stroke="#D6B36A" strokeWidth="0.8" strokeOpacity="0.4" />
                   </svg>
                   <div className="relative z-10 flex flex-col items-center">
-                    <div className="w-16 h-16 rounded-2xl bg-[#635BFF]/25 border border-[#8C96FF]/45 text-[#48D6A0] flex items-center justify-center mb-4">
+                    <div className="w-16 h-16 rounded-xl bg-[#064E3B] border border-[#D6B36A]/50 text-[#D6B36A] flex items-center justify-center mb-5">
                       <UserRound className="w-7 h-7" aria-hidden="true" />
                     </div>
-                    <p className="font-display text-[18px] font-semibold text-white">
+                    <p className="font-display text-[21px] font-semibold text-[#FAF7F0]">
                       Yasir Riaz, CPA
                     </p>
-                    <p className="mt-1 text-[13px] text-[#CBD5E1]">
+                    <p className="mt-1 text-[13px] text-[#E6F0E9]/80">
                       Yasir Riaz CPA LLC
                     </p>
-                    <p className="mt-3 font-mono text-[12px] tabular-nums text-[#48D6A0]">
+                    <p className="mt-4 font-mono text-[12px] tabular-nums text-[#D6B36A]">
                       Texas CPA · No. 101630
                     </p>
                   </div>
                 </div>
-                <div className="mt-4 pt-4 border-t border-[#E7E9F0] flex items-center justify-between text-[12.5px] font-medium text-[#626B80]">
+                <div className="mt-4 pt-3.5 border-t border-[#E2DBD0] flex items-center justify-between text-[12.5px] font-medium text-[#68756D]">
                   <span>Dallas &amp; Pakistan</span>
-                  <span className="text-[#635BFF] font-semibold">English · Urdu</span>
+                  <span className="text-[#064E3B] font-semibold">English · Urdu</span>
                 </div>
               </div>
             </div>
 
             {/* Approved Biography */}
             <div className="lg:col-span-8">
-              <div className="bg-white border border-[#E7E9F0] rounded-2xl p-7 sm:p-10 space-y-5 shadow-[0_14px_34px_-24px_rgba(23,27,56,0.12)]">
+              <div className="bg-[#FFFFFF] border border-[#E2DBD0] rounded-2xl p-7 sm:p-11 space-y-6">
                 {ABOUT_CONTENT.paragraphs.map((paragraph, idx) => (
                   <p
                     key={idx}
-                    className="text-[16px] text-[#20243A] leading-[1.75] max-w-[68ch]"
+                    className={`text-[#202923] leading-[1.78] max-w-[66ch] ${
+                      idx === 0 ? 'text-[17px] font-medium text-[#073B32]' : 'text-[15.5px]'
+                    }`}
                   >
                     {paragraph}
                   </p>
@@ -83,92 +88,112 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Credentials Table — Pale Blue Section */}
-      <section className="py-16 md:py-20 bg-[#EEF3FF] border-t border-[#E7E9F0]">
-        <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
+      {/* Credentials & Licensing — Soft Cream Editorial Section */}
+      <section className="py-18 md:py-22 bg-[#F3EBDD] border-b border-[#E2DBD0]">
+        <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
           <SectionReveal>
-            <div className="max-w-2xl mb-8">
-              <p className="text-[13px] font-semibold text-[#635BFF] mb-2">
-                Credentials &amp; Verification
-              </p>
-              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#171B38] tracking-tight">
-                Qualifications and licensing
-              </h2>
-            </div>
-
-            {/* Desktop table + mobile stacked cards */}
-            <div className="hidden md:block bg-white border border-[#E7E9F0] rounded-2xl overflow-hidden shadow-[0_14px_32px_-20px_rgba(23,27,56,0.16)]">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="border-b border-[#252B54] bg-[#171B38]">
-                    <th
-                      scope="col"
-                      className="py-3.5 px-6 text-[13px] font-semibold text-[#48D6A0] w-56"
-                    >
-                      Credential
-                    </th>
-                    <th
-                      scope="col"
-                      className="py-3.5 px-6 text-[13px] font-semibold text-white"
-                    >
-                      Detail
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#E7E9F0] bg-white">
-                  {ABOUT_CONTENT.credentials.map((row) => (
-                    <tr key={row.credential} className="hover:bg-[#F4F1FF]/55 transition-colors">
-                      <td className="py-4 px-6 text-[14.5px] font-semibold text-[#171B38] align-top">
-                        {row.credential}
-                      </td>
-                      <td className="py-4 px-6 text-[15px] text-[#20243A]">
-                        <div className="flex flex-wrap items-center justify-between gap-3">
-                          <span className="tabular-nums">{row.detail}</span>
-                          {row.verifyUrl && row.verifyInstruction && (
-                            <a
-                              href={row.verifyUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#635BFF] hover:text-[#171B38] underline underline-offset-4 transition-colors"
-                            >
-                              <span>{row.verifyInstruction}</span>
-                              <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                            </a>
-                          )}
-                        </div>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-
-            {/* Mobile structured cards */}
-            <div className="md:hidden space-y-3">
-              {ABOUT_CONTENT.credentials.map((row) => (
-                <div
-                  key={row.credential}
-                  className="bg-white border border-[#E7E9F0] rounded-xl p-4"
-                >
-                  <p className="text-[12.5px] font-semibold text-[#635BFF]">
-                    {row.credential}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+              <div className="lg:col-span-4 space-y-6">
+                <div>
+                  <p className="text-[12.5px] font-semibold tracking-wide text-[#8D6E32] mb-2">
+                    Credentials &amp; Verification
                   </p>
-                  <p className="mt-1 text-[15px] font-medium text-[#171B38] tabular-nums">
-                    {row.detail}
+                  <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#073B32] tracking-tight">
+                    Qualifications and licensing
+                  </h2>
+                  <p className="mt-3 text-[14.5px] text-[#68756D] leading-relaxed">
+                    Every client engagement is backed by an active Texas CPA license that you can verify independently online.
                   </p>
-                  {row.verifyUrl && row.verifyInstruction && (
-                    <a
-                      href={row.verifyUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="mt-2.5 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#635BFF] underline underline-offset-4"
-                    >
-                      <span>{row.verifyInstruction}</span>
-                      <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    </a>
-                  )}
                 </div>
-              ))}
+
+                <div className="rounded-xl overflow-hidden border border-[#D6B36A]/45 bg-[#073B32] p-2">
+                  <div className="aspect-[4/3] rounded-lg overflow-hidden">
+                    <img
+                      src={libraryStudyImg}
+                      alt="Private accounting study in emerald timber and warm stone"
+                      referrerPolicy="no-referrer"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div className="lg:col-span-8">
+                {/* Desktop table */}
+                <div className="hidden md:block bg-[#FFFFFF] border border-[#E2DBD0] rounded-2xl overflow-hidden shadow-[0_18px_36px_-22px_rgba(7,59,50,0.16)]">
+                  <table className="w-full text-left border-collapse">
+                    <thead>
+                      <tr className="border-b border-[#D6B36A]/35 bg-[#073B32]">
+                        <th
+                          scope="col"
+                          className="py-4 px-6 text-[13px] font-semibold text-[#D6B36A] w-52"
+                        >
+                          Credential
+                        </th>
+                        <th
+                          scope="col"
+                          className="py-4 px-6 text-[13px] font-semibold text-[#FAF7F0]"
+                        >
+                          Detail
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#E2DBD0] bg-[#FFFFFF]">
+                      {ABOUT_CONTENT.credentials.map((row) => (
+                        <tr key={row.credential} className="hover:bg-[#FAF7F0] transition-colors">
+                          <td className="py-4 px-6 text-[14.5px] font-semibold text-[#073B32] align-top">
+                            {row.credential}
+                          </td>
+                          <td className="py-4 px-6 text-[15px] text-[#202923]">
+                            <div className="flex flex-wrap items-center justify-between gap-3">
+                              <span className="tabular-nums">{row.detail}</span>
+                              {row.verifyUrl && row.verifyInstruction && (
+                                <a
+                                  href={row.verifyUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#064E3B] hover:text-[#073B32] underline underline-offset-4 decoration-[#D6B36A] transition-colors"
+                                >
+                                  <span>{row.verifyInstruction}</span>
+                                  <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                                </a>
+                              )}
+                            </div>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+
+                {/* Mobile structured cards */}
+                <div className="md:hidden space-y-3">
+                  {ABOUT_CONTENT.credentials.map((row) => (
+                    <div
+                      key={row.credential}
+                      className="bg-[#FFFFFF] border border-[#E2DBD0] rounded-xl p-4"
+                    >
+                      <p className="text-[12.5px] font-semibold text-[#8D6E32]">
+                        {row.credential}
+                      </p>
+                      <p className="mt-1 text-[15px] font-medium text-[#073B32] tabular-nums">
+                        {row.detail}
+                      </p>
+                      {row.verifyUrl && row.verifyInstruction && (
+                        <a
+                          href={row.verifyUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-2.5 inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-[#064E3B] underline underline-offset-4 decoration-[#D6B36A]"
+                        >
+                          <span>{row.verifyInstruction}</span>
+                          <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                        </a>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           </SectionReveal>
         </div>

@@ -1,99 +1,71 @@
-import {ServiceGroup, ServiceGroupId, ServiceItem} from '../data/services';
+import {ServiceGroup, ServiceItem} from '../data/services';
 import {ServiceCard} from './ServiceCard';
 import {SectionReveal} from './SectionReveal';
 
 interface ServiceCategorySectionProps {
   group: ServiceGroup;
   services: ServiceItem[];
+  index: number;
 }
-
-const SECTION_SURFACES: Record<
-  ServiceGroupId,
-  {bg: string; numColor: string; countColor: string}
-> = {
-  'before-you-start': {
-    bg: 'bg-[#FFF9F0]',
-    numColor: 'text-[#635BFF]',
-    countColor: 'text-[#626B80]',
-  },
-  'set-up': {
-    bg: 'bg-[#EEF3FF]',
-    numColor: 'text-[#635BFF]',
-    countColor: 'text-[#635BFF]',
-  },
-  'every-year': {
-    bg: 'bg-[#FFFFFF]',
-    numColor: 'text-[#0F7652]',
-    countColor: 'text-[#0F7652]',
-  },
-  bookkeeping: {
-    bg: 'bg-[#F4F1FF]',
-    numColor: 'text-[#635BFF]',
-    countColor: 'text-[#635BFF]',
-  },
-  ongoing: {
-    bg: 'bg-[#E8F8F1]',
-    numColor: 'text-[#0F7652]',
-    countColor: 'text-[#0F7652]',
-  },
-  'us-expats': {
-    bg: 'bg-[#FFFFFF]',
-    numColor: 'text-[#635BFF]',
-    countColor: 'text-[#626B80]',
-  },
-  'when-needed': {
-    bg: 'bg-[#EEF3FF]',
-    numColor: 'text-[#171B38]',
-    countColor: 'text-[#635BFF]',
-  },
-  advisory: {
-    bg: 'bg-[#FFF9F0]',
-    numColor: 'text-[#635BFF]',
-    countColor: 'text-[#626B80]',
-  },
-};
 
 export function ServiceCategorySection({
   group,
   services,
+  index,
 }: ServiceCategorySectionProps) {
-  const surface = SECTION_SURFACES[group.id];
+  const isEven = index % 2 === 0;
+  const bgClass = isEven
+    ? 'bg-[#FAF7F0]'
+    : index % 4 === 1
+      ? 'bg-[#FFFFFF]'
+      : 'bg-[#F3EBDD]/70';
+
+  const cardSurface = isEven ? 'white' : 'ivory';
+
   const gridColsClass =
     services.length === 1
-      ? 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3'
-      : services.length === 2
-        ? 'grid-cols-1 md:grid-cols-2'
-        : 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3';
+      ? 'grid-cols-1'
+      : 'grid-cols-1 md:grid-cols-2';
 
   return (
     <section
       id={group.id}
-      className={`scroll-mt-20 py-14 border-t border-[#E7E9F0] ${surface.bg}`}
+      className={`scroll-mt-24 py-14 md:py-18 border-t border-[#E2DBD0] ${bgClass}`}
     >
-      <div className="max-w-[1160px] mx-auto px-5 sm:px-8">
+      <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
         <SectionReveal>
-          <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2 mb-7">
-            <div className="flex items-baseline gap-3">
-              <span
-                className={`font-mono text-[13px] tabular-nums font-semibold ${surface.numColor}`}
-              >
-                {group.number}.
-              </span>
-              <h2 className="font-display text-2xl font-semibold text-[#171B38] tracking-tight">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            {/* Left Editorial Stage Header Column */}
+            <div className="lg:col-span-4 lg:sticky lg:top-24">
+              <div className="flex items-center gap-3 mb-3">
+                <span className="font-mono text-[13px] tabular-nums font-medium text-[#8D6E32]">
+                  {group.number}
+                </span>
+                <span className="h-[1px] w-8 bg-[#D6B36A]" aria-hidden="true" />
+                <span className="text-[12.5px] font-medium text-[#68756D] tabular-nums">
+                  {services.length} {services.length === 1 ? 'service' : 'services'}
+                </span>
+              </div>
+
+              <h2 className="font-display text-2xl sm:text-[28px] font-semibold text-[#073B32] tracking-tight leading-tight">
                 {group.title}
               </h2>
-            </div>
-            <p
-              className={`text-[13px] font-medium tabular-nums ${surface.countColor}`}
-            >
-              {services.length} {services.length === 1 ? 'service' : 'services'}
-            </p>
-          </div>
 
-          <div className={`grid ${gridColsClass} gap-6 items-stretch`}>
-            {services.map((service) => (
-              <ServiceCard key={service.slug} service={service} />
-            ))}
+              <p className="mt-3 text-[15px] text-[#68756D] leading-relaxed">
+                {group.summary}
+              </p>
+            </div>
+
+            {/* Right Service Cards Grid */}
+            <div className={`lg:col-span-8 grid ${gridColsClass} gap-5 items-stretch`}>
+              {services.map((service) => (
+                <ServiceCard
+                  key={service.slug}
+                  service={service}
+                  surface={cardSurface}
+                />
+              ))}
+            </div>
           </div>
         </SectionReveal>
       </div>

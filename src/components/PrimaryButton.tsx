@@ -7,7 +7,7 @@ interface PrimaryButtonProps {
   onClick?: () => void;
   type?: 'button' | 'submit';
   children: ReactNode;
-  variant?: 'violet' | 'navy' | 'mint' | 'outline';
+  variant?: 'jade' | 'emerald' | 'forest' | 'outline';
   size?: 'sm' | 'md' | 'lg';
   className?: string;
   disabled?: boolean;
@@ -18,7 +18,7 @@ export function PrimaryButton({
   onClick,
   type = 'button',
   children,
-  variant = 'violet',
+  variant = 'jade',
   size = 'md',
   className = '',
   disabled = false,
@@ -30,15 +30,16 @@ export function PrimaryButton({
   }[size];
 
   const variantStyles = {
-    violet:
-      'bg-[#635BFF] text-white hover:bg-[#5046E5] border border-[#635BFF] shadow-[0_8px_22px_-8px_rgba(99,91,255,0.52)] hover:shadow-[0_12px_26px_-8px_rgba(99,91,255,0.62)] font-semibold',
-    navy: 'bg-[#171B38] text-white hover:bg-[#232952] border border-[#171B38] shadow-[0_8px_20px_-8px_rgba(23,27,56,0.4)] font-semibold',
-    mint: 'bg-[#48D6A0] text-[#171B38] hover:bg-[#39C590] border border-[#48D6A0] shadow-[0_8px_20px_-8px_rgba(72,214,160,0.45)] font-semibold',
+    jade: 'bg-[#10B981] text-[#073B32] hover:bg-[#0EA572] border border-[#10B981] shadow-[0_8px_20px_-8px_rgba(16,185,129,0.5)] font-semibold',
+    emerald:
+      'bg-[#064E3B] text-[#FAF7F0] hover:bg-[#073B32] border border-[#D6B36A]/35 shadow-[0_10px_24px_-12px_rgba(6,78,59,0.45)] font-semibold',
+    forest:
+      'bg-[#073B32] text-[#FAF7F0] hover:bg-[#064E3B] border border-[#D6B36A]/45 font-semibold',
     outline:
-      'bg-white text-[#171B38] hover:bg-[#F4F1FF] border border-[#E7E9F0] hover:border-[#8C96FF] font-medium',
+      'bg-transparent text-[#073B32] hover:bg-[#E6F0E9] border border-[#064E3B]/25 hover:border-[#064E3B]/60 font-semibold',
   }[variant];
 
-  const baseClass = `inline-flex items-center justify-center gap-2 rounded-lg whitespace-nowrap shrink-0 transition-all duration-150 group focus-visible:outline-2 focus-visible:outline-offset-2 ${sizeStyles} ${variantStyles} ${
+  const baseClass = `inline-flex items-center justify-center gap-2 rounded-md whitespace-nowrap shrink-0 transition-all duration-150 group focus-visible:outline-2 focus-visible:outline-offset-2 ${sizeStyles} ${variantStyles} ${
     disabled ? 'opacity-60 cursor-not-allowed' : ''
   } ${className}`;
 

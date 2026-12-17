@@ -113,25 +113,25 @@ export function ConsultationForm() {
       <div
         role="status"
         aria-live="polite"
-        className="bg-white border border-[#48D6A0] rounded-2xl p-7 sm:p-10 shadow-[0_18px_40px_-24px_rgba(72,214,160,0.35)]"
+        className="bg-[#FFFFFF] border border-[#10B981] rounded-2xl p-7 sm:p-10 shadow-[0_22px_48px_-24px_rgba(6,78,59,0.25)]"
       >
-        <div className="w-11 h-11 rounded-xl bg-[#E8F8F1] text-[#0F7652] flex items-center justify-center mb-5">
+        <div className="w-11 h-11 rounded-xl bg-[#E6F0E9] text-[#064E3B] flex items-center justify-center mb-5">
           <CheckCircle2 className="w-6 h-6" aria-hidden="true" />
         </div>
-        <h2 className="font-display text-2xl font-semibold text-[#171B38]">
+        <h2 className="font-display text-2xl font-semibold text-[#073B32]">
           Consultation request received
         </h2>
-        <p className="mt-3 text-[15px] text-[#20243A] leading-relaxed max-w-lg">
+        <p className="mt-3 text-[15px] text-[#202923] leading-relaxed max-w-lg">
           Thank you for reaching out to Novera Tax. Your consultation details have been recorded for review by Yasir Riaz, CPA.
         </p>
-        <p className="mt-2 font-mono text-[12px] text-[#626B80] tabular-nums">
+        <p className="mt-2 font-mono text-[12px] text-[#68756D] tabular-nums">
           Reference: {submittedId}
         </p>
         <div className="mt-6">
           <button
             type="button"
             onClick={() => setSubmittedId(null)}
-            className="text-[14px] font-semibold text-[#635BFF] hover:text-[#171B38] underline underline-offset-4"
+            className="text-[14px] font-semibold text-[#064E3B] hover:text-[#073B32] underline underline-offset-4 decoration-[#D6B36A]"
           >
             Submit another inquiry
           </button>
@@ -141,10 +141,10 @@ export function ConsultationForm() {
   }
 
   const inputClass = (hasError: boolean) =>
-    `w-full rounded-lg border px-3.5 py-2.5 text-[15px] text-[#171B38] bg-white placeholder:text-[#626B80]/65 transition-colors focus:outline-none focus:ring-2 focus:ring-[#635BFF]/25 ${
+    `w-full rounded-lg border px-3.5 py-2.5 text-[15px] text-[#073B32] bg-[#FAF7F0]/55 placeholder:text-[#68756D]/65 transition-colors focus:outline-none focus:bg-[#FFFFFF] focus:ring-2 focus:ring-[#064E3B]/20 ${
       hasError
         ? 'border-red-600 focus:border-red-600'
-        : 'border-[#E7E9F0] focus:border-[#635BFF]'
+        : 'border-[#E2DBD0] focus:border-[#064E3B]'
     }`;
 
   return (
@@ -154,7 +154,7 @@ export function ConsultationForm() {
       data-netlify="true"
       noValidate
       onSubmit={handleSubmit}
-      className="bg-white border border-[#E7E9F0] rounded-2xl p-6 sm:p-9 space-y-6 shadow-[0_20px_44px_-24px_rgba(23,27,56,0.16)]"
+      className="bg-[#FFFFFF] border border-[#D6B36A]/45 rounded-2xl p-6 sm:p-10 space-y-6 shadow-[0_24px_52px_-24px_rgba(7,59,50,0.16)]"
     >
       <input type="hidden" name="form-name" value="consultation" />
 
@@ -172,9 +172,9 @@ export function ConsultationForm() {
       <div>
         <label
           htmlFor="contact-name"
-          className="block text-[14px] font-semibold text-[#171B38] mb-1.5"
+          className="block text-[14px] font-semibold text-[#073B32] mb-1.5"
         >
-          Name <span className="text-[#635BFF]">*</span>
+          Name <span className="text-[#8D6E32]">*</span>
         </label>
         <input
           id="contact-name"
@@ -200,9 +200,9 @@ export function ConsultationForm() {
       <div>
         <label
           htmlFor="contact-email"
-          className="block text-[14px] font-semibold text-[#171B38] mb-1.5"
+          className="block text-[14px] font-semibold text-[#073B32] mb-1.5"
         >
-          Email <span className="text-[#635BFF]">*</span>
+          Email <span className="text-[#8D6E32]">*</span>
         </label>
         <input
           id="contact-email"
@@ -228,9 +228,9 @@ export function ConsultationForm() {
       <div>
         <label
           htmlFor="contact-country"
-          className="block text-[14px] font-semibold text-[#171B38] mb-1.5"
+          className="block text-[14px] font-semibold text-[#073B32] mb-1.5"
         >
-          Country of residence <span className="text-[#635BFF]">*</span>
+          Country of residence <span className="text-[#8D6E32]">*</span>
         </label>
         <input
           id="contact-country"
@@ -256,9 +256,9 @@ export function ConsultationForm() {
       <div>
         <label
           htmlFor="contact-business-type"
-          className="block text-[14px] font-semibold text-[#171B38] mb-1.5"
+          className="block text-[14px] font-semibold text-[#073B32] mb-1.5"
         >
-          Type of business <span className="text-[#635BFF]">*</span>
+          Type of business <span className="text-[#8D6E32]">*</span>
         </label>
         <select
           id="contact-business-type"
@@ -294,8 +294,8 @@ export function ConsultationForm() {
 
       {/* 5. Do you already have a U.S. company? */}
       <fieldset>
-        <legend className="block text-[14px] font-semibold text-[#171B38] mb-2">
-          Do you already have a U.S. company? <span className="text-[#635BFF]">*</span>
+        <legend className="block text-[14px] font-semibold text-[#073B32] mb-2">
+          Do you already have a U.S. company? <span className="text-[#8D6E32]">*</span>
         </legend>
         <div className="grid grid-cols-2 gap-3">
           {(['Yes', 'No'] as const).map((choice) => {
@@ -305,8 +305,8 @@ export function ConsultationForm() {
                 key={choice}
                 className={`flex items-center justify-center gap-2.5 min-h-[44px] px-4 py-2.5 rounded-lg border text-[14.5px] font-medium cursor-pointer transition-colors ${
                   selected
-                    ? 'bg-[#F4F1FF] border-[#635BFF] text-[#171B38]'
-                    : 'bg-white border-[#E7E9F0] text-[#20243A] hover:bg-[#EEF3FF]'
+                    ? 'bg-[#E6F0E9] border-[#064E3B] text-[#073B32]'
+                    : 'bg-[#FAF7F0]/55 border-[#E2DBD0] text-[#202923] hover:bg-[#F3EBDD]/70'
                 }`}
               >
                 <input
@@ -315,7 +315,7 @@ export function ConsultationForm() {
                   value={choice}
                   checked={selected}
                   onChange={() => setForm({...form, hasUsCompany: choice})}
-                  className="accent-[#635BFF]"
+                  className="accent-[#064E3B]"
                 />
                 <span>{choice}</span>
               </label>
@@ -331,9 +331,9 @@ export function ConsultationForm() {
       <div>
         <label
           htmlFor="contact-help"
-          className="block text-[14px] font-semibold text-[#171B38] mb-1.5"
+          className="block text-[14px] font-semibold text-[#073B32] mb-1.5"
         >
-          What do you need help with? <span className="text-[#635BFF]">*</span>
+          What do you need help with? <span className="text-[#8D6E32]">*</span>
         </label>
         <textarea
           id="contact-help"
@@ -357,7 +357,7 @@ export function ConsultationForm() {
       <div className="pt-2">
         <PrimaryButton
           type="submit"
-          variant="violet"
+          variant="jade"
           size="lg"
           className="w-full sm:w-auto"
           disabled={submitting}

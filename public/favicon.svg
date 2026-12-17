@@ -1,12 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" fill="none">
-  <defs>
-    <linearGradient id="nvr-g" x1="10" y1="10" x2="26" y2="26" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#635BFF"/>
-      <stop offset="100%" stop-color="#9AA4FF"/>
-    </linearGradient>
-  </defs>
-  <rect width="36" height="36" rx="8" fill="#171B38"/>
-  <path d="M10 26V10H14.2L21.8 20.6V10H26V26H21.8L14.2 15.4V26H10Z" fill="#FFFFFF"/>
-  <path d="M21.8 10H26V15L21.8 10Z" fill="url(#nvr-g)"/>
-  <rect x="10" y="23.2" width="4.2" height="2.8" fill="#48D6A0"/>
+  <rect width="36" height="36" rx="6" fill="#073B32"/>
+  <rect x="2" y="2" width="32" height="32" rx="4.5" stroke="#D6B36A" stroke-opacity="0.45" stroke-width="0.9"/>
+  <path d="M10.5 25.5V10.5H14.2L21.8 20.6V10.5H25.5V25.5H21.8L14.2 15.4V25.5H10.5Z" fill="#FAF7F0"/>
+  <path d="M21.8 10.5H25.5V15L21.8 10.5Z" fill="#D6B36A"/>
+  <rect x="10.5" y="23" width="3.7" height="2.5" fill="#10B981"/>
 </svg>
